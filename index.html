@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Results</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Results</h1>
+        <p>Please enter the amount of subjects you take and the mark for each one.</p>
+        <label for="subjectCount">How many subjects do you have?</label>
+        <input id="subjectCount" type="number" min="1">
+        <button onclick="generateInputs()">Confirm</button>
+        <div id="subjectsArea"></div>
+        <button id="calculateBtn" onclick="calculate()" style="display: none;">Calculate Results</button>
+        <div id="output"></div>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
